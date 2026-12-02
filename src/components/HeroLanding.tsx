@@ -105,7 +105,7 @@ export const HeroLanding: React.FC<HeroLandingProps> = ({
         {/* Background Layering */}
         <div
           className="pointer-events-none absolute inset-0 bg-cover bg-center opacity-30 mix-blend-screen"
-          style={{ backgroundImage: `url('/images/ai/hero-cosmos.jpg')` }}
+          style={{ backgroundImage: `url('${import.meta.env.BASE_URL}images/ai/hero-cosmos.jpg')` }}
         />
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#05070d]/85 via-[#060a16]/65 to-[#05070d]" />
         <div className="pointer-events-none absolute inset-0 observatory-grid opacity-55" />

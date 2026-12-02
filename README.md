@@ -38,3 +38,7 @@ npm run dev
 npm run build
 npm run preview
 ```
+
+## GitHub Pages
+
+The site is deployed automatically to [https://amritbansingh29-code.github.io/TIMESHIFT/](https://amritbansingh29-code.github.io/TIMESHIFT/) when changes are pushed to `master`. The GitHub Actions workflow builds the app and publishes the `dist` directory.

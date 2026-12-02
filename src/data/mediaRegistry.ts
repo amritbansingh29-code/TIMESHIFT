@@ -1,6 +1,6 @@
 import type { MediaAsset } from '../types/timeshift';
 
-export const MEDIA_ASSETS: MediaAsset[] = [
+export const MEDIA_ASSETS: MediaAsset[] = ([
   // HERO & FUTURE CONCEPT ART
   {
     id: 'hero-cosmos',
@@ -682,7 +682,10 @@ export const MEDIA_ASSETS: MediaAsset[] = [
     category: 'World History',
     authenticityTag: 'NASA / Scientific Imagery'
   }
-];
+] satisfies MediaAsset[]).map((asset) => ({
+  ...asset,
+  src: `${import.meta.env.BASE_URL}${asset.src.slice(1)}`
+}));
 
 export const MEDIA_BY_ID: Record<string, MediaAsset> = Object.fromEntries(
   MEDIA_ASSETS.map((item) => [item.id, item])
